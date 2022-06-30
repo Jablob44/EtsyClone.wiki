@@ -1,5 +1,17 @@
 MVPS:
-0. Users have an account
-1. Users can browse products
-2. Users can list products
-3. Users can add items to their cart
+1. User accounts
+- Users can sign up, sign in, log out
+- Users can use a demo login to try the site
+- Users can't use some features without logging in
+
+2. Users can browse products
+- Users can see a list of products
+- Users can click on products to get more information on them
+
+3. Users can list products
+- Users must have an account to make a listing
+- Users will use a form to fill in the details for the listing
+
+4. Users can add items to their cart
+- Users can add items to the cart.
+- The items will be displayed in the cart
