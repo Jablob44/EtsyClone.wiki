@@ -24,3 +24,16 @@ Listings:
 | author_id | string  | not null, indexed, foreign key |
 | timestamps | datetime  | not null |
 
+***
+
+
+Reviews:
+
+| Column Name  | data type | details |
+| -----------  | --------- | ------ |
+| id  | integer | not null, primary key|
+| title | string  | not null |
+| body | string  | not null |
+| author_id | string  | not null, indexed, foreign key |
+| listing_id | string | not null, indexed, foreign key |
+| timestamps | datetime  | not null |
