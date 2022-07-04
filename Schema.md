@@ -10,9 +10,9 @@ Users:
 | `session_token` | string  | not null, indexed, unique |
 | `timestamps` | datetime  | not null |
 
-Index on `username`, unique: true
-Index on `email`, unique: true
-Index on `session_token`, unique: true
+* Index on `username`, unique: true
+* Index on `email`, unique: true
+* Index on `session_token`, unique: true
 
 ***
 
@@ -28,8 +28,8 @@ Listings:
 | `author_id` | string  | not null, indexed, foreign key |
 | `timestamps` | datetime  | not null |
 
-Index on `title`, unique: true
-Index on `author_id`, unique: true
+* Index on `title`, unique: true
+* Index on `author_id`, unique: true
 
 ***
 
@@ -46,8 +46,8 @@ Reviews:
 | `listing_id` | string | not null, indexed, foreign key |
 | `timestamps` | datetime  | not null |
 
-Index on `author_id`, unique: true
-Index on `listing_id`, unique: true
+* Index on `author_id`, unique: true
+* Index on `listing_id`, unique: true
 
 
 ***
@@ -62,5 +62,5 @@ Cart Items:
 | `listing_id` | string | not null, indexed, foreign key |
 | `timestamps` | datetime  | not null |
 
-Index on `author_id`, unique: true
-Index on `listing_id`, unique: true
+* Index on `author_id`, unique: true
+* Index on `listing_id`, unique: true
