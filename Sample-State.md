@@ -1,15 +1,16 @@
+Will update soon
 `{
     entities: {
         users: {
             1: {
                 id: 1,
                 username: "theworkingetsy"
-                email: 'theworkingetsy@gmail.com'
+                email: "theworkingetsy@gmail.com"
             },
             2: {
                 id: 2,
                 username: "etsy2"
-                email: 'etsy2@gmail.com'
+                email: "etsy2@gmail.com"
             }
         }
     }
