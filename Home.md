@@ -4,4 +4,4 @@ Design Docs:
 
 * [MVPs](https://github.com/Jablob44/EtsyClone/wiki/MVPs)
 * [Schema](https://github.com/Jablob44/EtsyClone/wiki/Schema)
-* [Sample State]()
+* [Sample State](https://github.com/Jablob44/EtsyClone/wiki/Sample-State)
