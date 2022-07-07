@@ -1,5 +1,6 @@
-# MVPS:
+# MVPS: (will update soon)
 ## 1. Hosting on Heroku
+- App is deployed on Heroku
 ## 2. User accounts
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
