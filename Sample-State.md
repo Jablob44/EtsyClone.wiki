@@ -14,7 +14,7 @@
                 username: "etsy2"
                 email: "etsy2@gmail.com"
             }
-        }
+        },
 
         products: {
             10: {
@@ -31,7 +31,7 @@
                 price: 15,
                 authorId: 2
             }
-        }
+        },
 
         reviews: {
             22: {
@@ -42,7 +42,7 @@
                 authorId: 2,
                 listingId: 10
             }
-        }
+        },
 
         cartItems: {
             40: {
@@ -51,7 +51,7 @@
                 userId: 2,
                 listingId: 1
             }
-        }
+        },
 
         session: {
             currentUser: {
