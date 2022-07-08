@@ -22,14 +22,14 @@
             title: "something",
             body: "Something you can buy",
             price: 10,
-            author_id: 1
+            authorId: 1
         },
         11: {
             id: 11,
             title: "something else",
             body: "Something else you can buy",
             price: 15,
-            author_id: 2
+            authorId: 2
         }
     }
 
@@ -39,8 +39,8 @@
             title: "best something",
             body: "this is the best something",
             rating: 5,
-            author_id: 2,
-            listing_id: 10
+            authorId: 2,
+            listingId: 10
         }
     }
 
@@ -48,8 +48,8 @@
         40: {
             id: 40,
             quantity: 10,
-            user_id: 2,
-            listing_id: 1
+            userId: 2,
+            listingId: 1
         }
     }
 
