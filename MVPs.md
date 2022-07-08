@@ -1,4 +1,4 @@
-# MVPS: (will update soon)
+# MVPS:
 ## 1. Hosting on Heroku (.5 days)
 - App is deployed on Heroku
 
