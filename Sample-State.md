@@ -16,7 +16,7 @@
             }
         },
 
-        products: {
+        listings: {
             10: {
                 id: 10,
                 title: "something",
