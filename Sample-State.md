@@ -1,6 +1,6 @@
 **Will update soon**. 
 
-`{
+```{
     entities: {
         users: {
             1: {
@@ -58,4 +58,4 @@
         id: 2
       }
     }
-}`
+}```
