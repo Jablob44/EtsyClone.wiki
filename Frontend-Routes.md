@@ -1,9 +1,9 @@
 The components:
-* Root
-  * App
-    * NavBar
-    * rendered pages
-    * Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * `rendered pages`
+    * `Footer`
 
 These are the frontend routes. They define what will be rendered to the user.  
 
