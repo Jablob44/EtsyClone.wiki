@@ -6,3 +6,4 @@ Live link (just regular Etsy for now): https://www.etsy.com
 * [Schema](https://github.com/Jablob44/EtsyClone/wiki/Schema)
 * [Sample State](https://github.com/Jablob44/EtsyClone/wiki/Sample-State)
 * [Backend routes](https://github.com/Jablob44/EtsyClone/wiki/Backend-routes)
+* [Frontend routes](https://github.com/Jablob44/EtsyClone/wiki/Frontend-Routes)
