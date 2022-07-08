@@ -1,24 +1,29 @@
 # MVPS: (will update soon)
-## 1. Hosting on Heroku
+## 1. Hosting on Heroku (.5 days)
 - App is deployed on Heroku
-## 2. User accounts
+
+## 2. User accounts and demo account (2 days)
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use some features without logging in
 
-## 3. Users can browse products
+## 3. Users can browse products(2 days)
 - Users can see a list of products
 - Users can click on products to get more information on them
+- Users can search for products
 
-## 4. Users can list products
+## 4. Users can list products (2 days)
 - Users must have an account to make a listing
 - Users will use a form to fill in the details for the listing
+- Users can edit/remove a listing
 
-## 5. Users can add items to their cart
+## 5. Users can add items to their cart (2 days)
 - Users can add items to the cart.
 - The items will be displayed in the cart
 
-## 6. Users can search for products
+## 6. Users can write reviews (1 day)
+- If a user is signed in, they can write a review
+- A user can edit/delete their reviews
 
-## 7. Production README
+## 7. Production README (.5)
 
