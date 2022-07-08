@@ -1,5 +1,5 @@
 # Schema:
-Users:
+`users`:
 
 | Column Name  | data type | details |
 | -----------  | --------- | ------ |
@@ -17,7 +17,7 @@ Users:
 ***
 
 
-Listings:
+`listings`:
 
 | Column Name  | data type | details |
 | -----------  | --------- | ------ |
@@ -34,7 +34,7 @@ Listings:
 ***
 
 
-Reviews:
+`reviews`:
 
 | Column Name  | data type | details |
 | -----------  | --------- | ------ |
@@ -53,7 +53,7 @@ Reviews:
 ***
 
 
-Cart Items:
+`cart_items`:
 | Column Name  | data type | details |
 | -----------  | --------- | ------ |
 | `id`  | integer | not null, primary key|
